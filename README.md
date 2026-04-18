@@ -1,81 +1,75 @@
-# Genius
+# G3sha AI - 2026
 
-Welcome to Genius! Genius is an AI SaaS platform that offers five powerful AI tools to enhance your productivity and creativity. These tools include conversation AI, code generation AI, image generation AI, music generation AI, and video generation AI. With seamless integration of Stripe for payments, Crisp for error handling and customer support, and Clerk for authentication, Genius provides a comprehensive and efficient user experience.
+Welcome to **G3sha AI**! This is a modernized, free-to-use AI SaaS platform powered by Google Gemini and Hugging Face. Originally based on the Genius platform, it has been stripped of complex payment logic and bulky database dependencies to provide a lightweight, blazingly fast AI experience.
 
-## Key Features
+## ✨ Key Features
 
-- **Conversation AI (Open AI)**: Enhance your communication with intelligent conversational responses.
-- **Code Generation AI (Open AI)**: Streamline your coding process with AI-powered code generation.
-- **Image Generation AI (Open AI)**: Create stunning images with the help of advanced AI algorithms.
-- **Music Generation AI (Replicate AI)**: Compose unique music tracks effortlessly.
-- **Video Generation AI (Replicate AI)**: Produce engaging videos with AI-driven video generation.
-- **Usage Limits**: Users can use each tool up to 5 times. For unlimited access, users can upgrade to the pro version.
-- **Payment Integration (Stripe)**: Secure and efficient payment processing for upgrading to the pro version.
-- **Error Handling & Customer Support (Crisp)**: Ensure smooth operation and immediate support for users.
-- **Authentication (Clerk)**: Secure and easy authentication process for all users.
-- **Landing Page**: An engaging landing page for users before they sign in to Genius.
+- **💬 Conversation AI (Google Gemini 2.5 Flash)**: Experience lightning-fast, intelligent conversational responses with the latest Gemini model.
+- **💻 Code Generation AI (Google Gemini 2.5 Flash)**: Generate, refactor, and debug code snippets using advanced reasoning.
+- **🎨 Image Generation AI (Hugging Face / FLUX.1)**: Create stunning, high-definition images using the state-of-the-art FLUX.1 models via Hugging Face.
+- **🚀 Zero Friction**: Removed all Stripe subscription requirements and Prisma database dependencies. No waitlists, no credits—just pure AI.
+- **🔐 Secure Auth (Clerk)**: Industry-standard authentication for all users.
+- **⚡ Next.js 14**: Built with the latest Next.js App Router for optimal performance.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-- **Next.js 14**: React framework for building server-side rendered web applications.
-- **React**: JavaScript library for building user interfaces.
-- **MySQL**: Relational database management system for storing and retrieving data.
-- **Prisma**: Modern database toolkit for TypeScript and Node.js.
-- **Tailwind CSS**: Utility-first CSS framework for building custom designs.
+- **Framework**: [Next.js 14 (App Router)](https://nextjs.org/)
+- **AI Models**: Google Gemini 2.5 Flash, Hugging Face (FLUX.1-schnell)
+- **Styling**: Tailwind CSS, Shadcn UI
+- **Auth**: Clerk
+- **Icons**: Lucide React
+- **Client State**: Zustand
 
-## Third-party Libraries
+## 🔑 Environment Variables
 
-- **shadcn-ui**: Component library for building responsive user interfaces.
-- **clerk**: Authentication library for secure user authentication.
-- **crisp-sdk-web**: Library for integrating Crisp for customer support and error handling.
-- **lucide-react & react-icons**: Icon libraries for visual enhancements.
-- **react-hook-form**: Form handling library for efficient form management.
-- **react-hot-toast**: Notification library for displaying alerts and messages.
-- **react-markdown**: Library for rendering Markdown in React components.
-- **openai**: The official TypeScript library for the OpenAI API.
-- **replicate**: Library for integrating Replicate AI models.
-- **stripe**: Library for integrating Stripe for payment processing.
-- **tailwind-merge**: Utility to merge Tailwind CSS classes efficiently.
-- **typewriter-effect**: Library for creating typewriter animations in React.
-- **zod**: TypeScript-first schema validation library for type-safe data handling.
-- **zustand**: State management library for managing application state.
-- **axios**: HTTP client for making API calls.
-
-## Environment Variables
-
-Ensure to set up the following environment variables in your `.env` file:
+To run G3sha AI locally, you need a `.env` file with the following keys:
 
 ```env
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
+# Clerk Authentication
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
+CLERK_SECRET_KEY=your_clerk_secret_key
 NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
 NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
 NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/dashboard
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/dashboard
-OPENAI_API_KEY=
-REPLICATE_API_TOKEN=
-DATABASE_URL=
-STRIPE_API_KEY=
-NEXT_PUBLIC_APP_URL=
-STRIPE_WEBHOOK_SECRET=
+
+# Google Gemini API
+GEMINI_API_KEY=your_gemini_api_key
+
+# Hugging Face API
+HUGGING_FACE_TOKEN=your_hugging_face_token
 ```
 
+## 🚀 Getting Started
 
-## Getting Started
+Follow these steps to get your own instance of G3sha AI running:
 
-To get started with the Genius project, follow these steps:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/vsanthoshraj/g3sha_ai.git
+   cd g3sha_ai
+   ```
 
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-1. Install dependencies: `npm install` or `yarn install`
-2. Set up environment variables in `.env` file based on the provided template.
-3. Set up prisma to sync with your db: `prisma generate` then `npx prisma db push`.
-4. Run the development server: `npm run dev` or `yarn dev`
-5. Open your browser and navigate to the specified URL to access the application.
+3. **Configure Environment**:
+   Create a `.env` file in the root directory and add your API keys (see [Environment Variables](#-environment-variables)).
 
-## Contribution
+4. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-Contributions to the Genius project are welcome! Whether you're fixing a bug, implementing a new feature, or improving documentation, your contributions help enhance the platform for everyone.
+5. **Open your browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000) to start generating!
 
-## License
+## 🤝 Contribution
 
-This project is not licensed.
+Contributions to the G3sha AI project are welcome! Feel free to open an issue or submit a pull request.
+
+## 📜 License
+
+Created for open-source exploration. © 2026 G3sha AI.
